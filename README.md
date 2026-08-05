@@ -1,58 +1,260 @@
-<h1 align="center">Hi 👋, I'm Rutuja Warkhade</h1>
+<div align="center">
+
+# Hi 👋, I'm Rutuja Shivaji Warkhade
+
+### 🚀 AI Engineer | Data Scientist | Generative AI Enthusiast
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Engineer;Machine+Learning+Engineer;Generative+AI+Developer;LLMs+%7C+RAG+%7C+LangChain;Python+Developer;Always+Learning+New+Technologies" />
+
+<p>
+
+<img src="https://komarev.com/ghpvc/?username=RutujaWarkhade&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/RutujaWarkhade?style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/RutujaWarkhade?style=for-the-badge"/>
+
+</p>
+
+</div>
+
+---
+
+# 💫 About Me
+
+🎓 B.Tech Computer Engineering Student (CGPA **8.58**)
+
+🤖 AI/ML Engineer passionate about solving real-world problems using Machine Learning and Generative AI.
+
+💡 Interested in
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Deep Learning
+- Computer Vision
+- NLP
+- AI Agents
+
+🏆 Highlights
+
+- ✅ 3 AI/ML Internships
+- 🏅 National Level Hackathon Finalist
+- 📄 Research Publication
+- 👨‍🏫 Training & Learning Lead – AI Club
+- 👨‍💼 IEEE Student Branch Executive Member
+
+---
+
+# 🚀 Tech Stack
+
+### Programming Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,cpp"/>
+
+</p>
+
+### Machine Learning & Deep Learning
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+</p>
+
+`Scikit-learn` • `XGBoost` • `Random Forest` • `SVM` • `KNN`
+
+`ANN` • `CNN` • `LSTM`
+
+---
+
+### Generative AI
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- FAISS
+- Prompt Engineering
+- Sentence Transformers
+- Semantic Search
+- Vector Databases
+- Embeddings
+- TF-IDF
+- NLTK
+- SpaCy
+
+---
+
+### Computer Vision
+
+- YOLOv8
+- OpenCV
+- Object Detection
+- Image Processing
+
+---
+
+### Deployment
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=flask,fastapi,git,github,vscode"/>
+
+</p>
+
+- Streamlit
+- Jupyter Notebook
+
+---
+
+### Cloud & Analytics
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=aws,azure"/>
+
+</p>
+
+Power BI • Tableau • SQL
+
+---
+
+# 📌 Featured Projects
+
+## 🩺 MediSense AI
+
+### Multilingual Medical Assistant using RAG & LLM
+
+**Tech Stack**
+
+Python • LangChain • FAISS • Streamlit • GROQ • NLP
+
+### Features
+
+- RAG Pipeline
+- Medical Question Answering
+- Multilingual Support
+- Speech-to-Text
+- Text-to-Speech
+- Nearby Hospital Finder
+- Symptom Extraction
+
+🔗 https://github.com/RutujaWarkhade/Medical_Chatbot
+
+---
+
+## 🏦 Bank Customer Churn Prediction
+
+Python • TensorFlow • ANN • Streamlit
+
+- Deep Learning Model
+- Interactive Dashboard
+- Real-time Predictions
+- Customer Churn Probability
+
+🔗 https://github.com/RutujaWarkhade/Bank-Customer-Churn-Prediction
+
+---
+
+## 🚑 Real-Time Human Detection for Disaster Rescue
+
+YOLOv8 • OpenCV • Python
+
+- Human Detection
+- Disaster Rescue
+- Real-Time Object Detection
+
+---
+
+## 🚦 Traffic Volume Prediction
+
+Python • XGBoost • Time Series
+
+- Feature Engineering
+- Ensemble Learning
+- R² Score 0.98
+
+---
+
+# 🏆 Achievements
+
+🥇 Finalist – Hackatron (ABV-IIITM Gwalior)
+
+🥇 Finalist – DIPEX 2026
+
+📄 Research Publication
+
+👨‍🏫 AI Club Training & Learning Lead
+
+👨‍💼 IEEE Executive Member
+
+---
+
+# 📊 GitHub Analytics
 
 <p align="center">
-  👩‍💻 A passionate Computer Engineering student exploring AI & Data Science.
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=RutujaWarkhade&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RutujaWarkhade&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-### 🧰 Languages and Tools:
-<p align="left">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-</p>
-
----
-
-### 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RutujaWarkhade&show_icons=true&theme=radical" alt="GitHub Stats" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RutujaWarkhade&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-### 🔥 GitHub Streak:
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RutujaWarkhade&theme=radical&hide_border=false" alt="GitHub Streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=RutujaWarkhade&theme=algolia&no-frame=true&margin-w=15&row=1"/>
+
 </p>
 
 ---
 
-### 🏆 GitHub Trophies:
+# 📈 Contribution Graph
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RutujaWarkhade&theme=radical&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RutujaWarkhade&theme=tokyo-night"/>
+
 </p>
 
 ---
 
-### 💡 Most Used Languages:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RutujaWarkhade&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+# 📫 Connect with Me
+
+📧 **Email**
+
+**rutujawarkhade14@gmail.com**
+
+💼 **LinkedIn**
+
+https://www.linkedin.com/in/rutuja-warkhade/
+
+💻 **GitHub**
+
+https://github.com/RutujaWarkhade
 
 ---
 
-### 📬 Connect with Me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/rutuja-warkhade-b79085288/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.hackerrank.com/rutujawarkhade14" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white" alt="HackerRank" />
-  </a>
-</p>
+# 💬 Quote
+
+> "The best way to predict the future is to build it with AI."
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**If you like my work, consider giving a ⭐ to my repositories.**
+
+</div>
