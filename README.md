@@ -166,6 +166,7 @@ YOLOv8 • OpenCV • Python
 - Real-Time Object Detection
 
 🔗 https://github.com/RutujaWarkhade/AI-Based-Early-Disaster-Warning-Victim-Detection-and-Rescue-Path-System
+
 ---
 
 ## 🚦 Traffic Volume Prediction
