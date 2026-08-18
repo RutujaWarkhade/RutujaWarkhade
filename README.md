@@ -124,13 +124,11 @@ Power BI • Tableau • SQL
 
 ## 🩺 MediSense AI
 
-### Multilingual Medical Assistant using RAG & LLM
-
 🔗 https://github.com/RutujaWarkhade/Medical_Chatbot
 
 ---
 
-## Autonomous Energy Optimization Platform for Smart Grids
+## ⚡ Autonomous Energy Optimization Platform for Smart Grids
 
 🔗 https://github.com/RutujaWarkhade/Autonomous-Energy-Optimization-Platform-for-Smart-Grids
 
