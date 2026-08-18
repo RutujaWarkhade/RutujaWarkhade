@@ -126,56 +126,25 @@ Power BI • Tableau • SQL
 
 ### Multilingual Medical Assistant using RAG & LLM
 
-**Tech Stack**
-
-Python • LangChain • FAISS • Streamlit • GROQ • NLP
-
-### Features
-
-- RAG Pipeline
-- Medical Question Answering
-- Multilingual Support
-- Speech-to-Text
-- Text-to-Speech
-- Nearby Hospital Finder
-- Symptom Extraction
-
 🔗 https://github.com/RutujaWarkhade/Medical_Chatbot
 
 ---
 
-## 🏦 Bank Customer Churn Prediction
+## Autonomous Energy Optimization Platform for Smart Grids
 
-Python • TensorFlow • ANN • Streamlit
-
-- Deep Learning Model
-- Interactive Dashboard
-- Real-time Predictions
-- Customer Churn Probability
-
-🔗 https://github.com/RutujaWarkhade/Bank-Customer-Churn-Prediction
+🔗 https://github.com/RutujaWarkhade/Autonomous-Energy-Optimization-Platform-for-Smart-Grids
 
 ---
 
-## 🚑 Real-Time Human Detection for Disaster Rescue
-
-YOLOv8 • OpenCV • Python
-
-- Human Detection
-- Disaster Rescue
-- Real-Time Object Detection
+## 🚑 AI-Based Multi-Disaster Prediction & Rescue System
 
 🔗 https://github.com/RutujaWarkhade/AI-Based-Early-Disaster-Warning-Victim-Detection-and-Rescue-Path-System
 
 ---
 
-## 🚦 Traffic Volume Prediction
+## 🎙️ Audio to Emoji – Assistive Communication App
 
-Python • XGBoost • Time Series
-
-- Feature Engineering
-- Ensemble Learning
-- R² Score 0.98
+🔗 https://github.com/RutujaWarkhade/VoiceBridge
 
 ---
 
