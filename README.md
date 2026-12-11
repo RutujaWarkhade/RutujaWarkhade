@@ -37,7 +37,7 @@
 
 🏆 Highlights
 
-- ✅ 3 AI/ML Internships
+- ✅ 4 AI/ML Internships
 - 🏅 National Level Hackathon Finalist
 - 📄 Research Publication
 - 👨‍🏫 Training & Learning Lead – AI Club
