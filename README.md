@@ -224,6 +224,4 @@ https://github.com/RutujaWarkhade
 
 ### ⭐ Thanks for visiting my profile!
 
-**If you like my work, consider giving a ⭐ to my repositories.**
-
 </div>
